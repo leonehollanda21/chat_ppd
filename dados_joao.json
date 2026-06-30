@@ -1,0 +1,8 @@
+{
+  "contacts": [
+    {"name":"leone","online":true,"unread":0}
+  ],
+  "messages": {
+    "leone": [{"sender":"leone","text":"Olá","time":"13:01","pending":false},{"sender":"me","text":"olá joao","time":"13:01","pending":false},{"sender":"leone","text":"td bem?","time":"13:01","pending":false},{"sender":"me","text":"ola","time":"13:02","pending":false},{"sender":"me","text":"ola olaola olaolaola","time":"13:02","pending":false},{"sender":"me","text":"k","time":"13:02","pending":false},{"sender":"me","text":"k","time":"13:02","pending":false},{"sender":"me","text":"k","time":"13:02","pending":false},{"sender":"me","text":"k","time":"13:02","pending":false},{"sender":"me","text":"k","time":"13:02","pending":false}]
+  }
+}

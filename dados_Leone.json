@@ -1,0 +1,8 @@
+{
+  "contacts": [
+    {"name":"joao","online":true,"unread":0}
+  ],
+  "messages": {
+    "joao": [{"sender":"me","text":"Olá","time":"13:01","pending":false},{"sender":"joao","text":"olá joao","time":"13:01","pending":false},{"sender":"me","text":"td bem?","time":"13:01","pending":false},{"sender":"joao","text":"ola","time":"13:02","pending":false},{"sender":"joao","text":"ola olaola olaolaola","time":"13:02","pending":false},{"sender":"joao","text":"k","time":"13:02","pending":false},{"sender":"joao","text":"k","time":"13:02","pending":false},{"sender":"joao","text":"k","time":"13:02","pending":false},{"sender":"joao","text":"k","time":"13:02","pending":false},{"sender":"joao","text":"k","time":"13:02","pending":false}]
+  }
+}
